@@ -1,0 +1,9 @@
+/*styles.css */
+body {
+    color:red;
+    display: flex;
+    background-color: aqua;
+    background-image: -moz-element(cat);
+    background: linear-gradient(to right, #a044ff);
+    justify-content: center;
+}
